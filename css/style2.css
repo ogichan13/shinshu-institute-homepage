@@ -1,0 +1,98 @@
+header {
+    color: black;
+    background-color: rgb(215, 215, 215);
+    padding: 5px 10px;
+    display: flex;
+    align-content: space-between;
+    .logo {
+        display: block;
+        img {
+            display: block;
+            height: 140px;
+            padding: 10px;
+        }
+    }
+    nav {
+        ul {
+            display: flex;
+            align-items: center;
+            gap: 0;
+            padding: 60px 8px;
+            list-style-type: none;
+        }
+        a {
+            color: black;
+            font-size: 25px;
+            font-weight: bold;
+            text-decoration: none;
+            &:hover {
+                color: rgb(254, 68, 1);
+            }
+        }
+    }
+    
+}
+
+main {
+    span {
+        color: red;
+        font-size: 20px;
+        font-weight: bolder;
+    }
+    a {
+        color: black;
+        background-color: rgb(116, 203, 116);
+        display: block;
+        font-size: 23px;
+        padding: 3px;
+        font-family: "Meiryo", "Yu Gothic", "Noto Sans JP", sans-serif;
+        font-weight: 600;
+        text-decoration: none;
+
+    }
+    h2 {
+        background-color: rgb(116, 203, 116);
+        padding: 3px;
+
+    }
+}
+
+footer {
+    color: white;
+    background-color: rgb(116, 203, 116);
+    padding: 10px 5px;
+    display: grid;
+    justify-items: center;
+    .logo {
+        display: block;
+        img {
+            display: block;
+            width: 300px;
+            height: 100px;
+            padding: 5px;
+        }
+    }
+    nav {
+        ul {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            padding: 5px;
+            list-style-type: none;
+        }
+        a {
+            color: white;
+            background-color: rgb(116, 203, 116);
+            font-size: 25px;
+            font-weight: bolder;
+            text-decoration: none;
+            &:hover {
+                color: rgb(254, 68, 1);
+            }
+        }
+    }
+    .copyright {
+        font-size: 15px;
+    }    
+}
+

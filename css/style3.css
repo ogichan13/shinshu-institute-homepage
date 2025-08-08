@@ -1,0 +1,125 @@
+
+header {
+    color: black;
+    background-color: rgb(215, 215, 215);
+    padding: 5px 10px;
+    display: flex;
+    align-content: space-between;
+    .logo {
+        display: block;
+        img {
+            display: block;
+            height: 140px;
+            padding: 10px;
+        }
+    }
+    nav {
+        ul {
+            display: flex;
+            align-items: center;
+            gap: 0;
+            padding: 60px 8px;
+            list-style-type: none;
+        }
+        a {
+            color: black;
+            font-size: 25px;
+            font-weight: bold;
+            text-decoration: none;
+            &:hover {
+                color: rgb(254, 68, 1);
+            }
+        }
+    }
+    
+}
+
+.layout3 {
+    display: grid;
+    grid-template-columns: 700px 1fr;
+    gap: 20px;
+    aside {
+        h2 {
+            background-color: rgb(233, 121, 23);
+        }
+        #menu {
+    display: grid;
+    gap: 20px;
+    text-align: center;
+    grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+    max-width: 1fr;
+    margin: auto;
+    padding: 15px;
+    }
+    img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    }
+    h1 {
+    margin: 30px 0;
+    font-size: 30px;
+    }
+    h2 {
+    margin-top: 17px;
+    }
+    }
+    main {
+        h2 {
+            background-color: rgb(116, 203, 116);
+        }
+  
+    }
+}
+
+h2 {
+        background-color: rgb(116, 203, 116);
+    }
+    h3 {
+        background-color: greenyellow;
+    }
+
+main {
+    color: black;
+    background-color: white;
+    
+}
+
+footer {
+    color: white;
+    background-color: rgb(116, 203, 116);
+    padding: 10px 5px;
+    display: grid;
+    justify-items: center;
+    .logo {
+        display: block;
+        img {
+            display: block;
+            width: 300px;
+            height: 100px;
+            padding: 5px;
+        }
+    }
+    nav {
+        ul {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            padding: 5px;
+            list-style-type: none;
+        }
+        a {
+            color: white;
+            background-color: rgb(116, 203, 116);
+            font-size: 25px;
+            font-weight: bolder;
+            text-decoration: none;
+            &:hover {
+                color: rgb(254, 68, 1);
+            }
+        }
+    }
+    .copyright {
+        font-size: 15px;
+    }    
+}

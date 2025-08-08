@@ -1,0 +1,200 @@
+header {
+    color: black;
+    background-color: rgb(215, 215, 215);
+    padding: 5px 10px;
+    display: flex;
+    align-content: space-between;
+    .logo {
+        display: block;
+        img {
+            display: block;
+            height: 140px;
+            padding: 10px;
+        }
+    }
+    nav {
+        ul {
+            display: flex;
+            align-items: center;
+            gap: 0;
+            padding: 60px 8px;
+            list-style-type: none;
+        }
+        a {
+            color: black;
+            font-size: 25px;
+            font-weight: bold;
+            text-decoration: none;
+            &:hover {
+                color: rgb(254, 68, 1);
+            }
+        }
+    }
+    
+}
+
+.hero {
+    color: white;
+    text-align: center;
+    height: 700px;
+    background-image: url(../img/SIU1.jpg);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    h2 {
+        font-size: 60px;
+        font-weight: 600;
+    }
+    p {
+        font-size: 30px;
+        font-weight: 400;
+        margin-top: 30px;
+    }
+}
+
+.layout1 {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 20px;
+    aside {
+        h2 {
+            background-color: rgb(233, 121, 23);
+        }
+        span {
+            color: red;
+            font-weight: bolder;    
+        }
+        a:hover {
+            color: rgb(254, 68, 1);
+        }
+    }
+    main {
+        h2 {
+            background-color: rgb(116, 203, 116);
+        }
+        
+        img {
+            width: 880px;
+            height: 400px;
+        }
+        
+    }
+}
+
+.form-item {
+    display: grid;
+    gap: 10px;
+    label {
+        font-size: 14px;
+    }
+    + .form-item {
+        margin-top: 15px;
+    }
+    input,
+    textarea {
+        border: 1px solid rgb(182, 182, 182);
+        padding: 0.8em 0.5em;
+        border-radius: 8px;
+        &::placeholder {
+            color: rgb(98, 98, 98);
+        }
+    }
+    textarea {
+        resize: none;
+    }
+    button {
+        font-size: 16px;
+        display: inline-block;
+        color: white;
+        background-color: coral;
+        border: none;
+        padding: 1em 2em;
+        border-radius: 8px;
+        &:hover {
+            background-color: rgb(254, 68, 1);
+        }
+    }
+}
+
+.access {
+    .layout2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+        gap: 50px;
+    }
+    .text2 {
+        h3 {
+            text-align: center;
+            font-size: 20px;
+            font-weight: 700;
+            margin: 0 0 20px;
+            display: flex;
+            align-items: baseline;
+            gap: 1em;
+        }
+        dl {
+            display: grid;
+            grid-template-columns: 100px 1fr;
+            dt,dd {
+                font-size: 14px;
+                padding: 10px;
+                border-top: 1px solid white
+            }
+        }
+    }
+    .map {
+        border-radius: 20px;
+        overflow: hidden;
+        iframe {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 5 /4;
+        }
+    }
+}
+
+footer {
+    color: white;
+    background-color: rgb(116, 203, 116);
+    width: 355%;
+    padding: 10px 5px;
+    display: grid;
+    justify-items: center;
+    .logo {
+        display: block;
+        img {
+            display: block;
+            width: 300px;
+            height: 100px;
+            padding: 5px;
+        }
+    }
+    nav {
+        ul {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            padding: 5px;
+            list-style-type: none;
+        }
+        a {
+            color: white;
+            background-color: rgb(116, 203, 116);
+            font-size: 25px;
+            font-weight: bolder;
+            text-decoration: none;
+            &:hover {
+                color: rgb(254, 68, 1);
+            }
+        }
+    }
+    .copyright {
+        font-size: 15px;
+    }    
+}
+
+
